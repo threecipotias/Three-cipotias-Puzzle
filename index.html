@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Three Cipotias – Puzzle (Canvas)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ui">
+    <div class="brand">
+      <div class="logo">THREE</div>
+      <div class="wordmark">Cipotias</div>
+    </div>
+    <div class="panel">
+      <div>Score: <span id="score">0</span></div>
+      <div>Level: <span id="level">1</span></div>
+      <div>Lines: <span id="lines">0</span></div>
+      <div class="next">
+        <span>Siguiente</span>
+        <canvas id="next" width="100" height="100"></canvas>
+      </div>
+      <div class="buttons">
+        <button id="btn-left">◀</button>
+        <button id="btn-rotate">⟳</button>
+        <button id="btn-right">▶</button>
+        <button id="btn-soft">▼</button>
+        <button id="btn-hard">⤓</button>
+        <button id="btn-pause">⏸</button>
+      </div>
+    </div>
+  </div>
+
+  <canvas id="game" width="320" height="640"></canvas>
+
+  <script src="game.js"></script>
+</body>
+</html>
